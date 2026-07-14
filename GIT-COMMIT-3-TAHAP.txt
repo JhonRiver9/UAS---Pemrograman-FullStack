@@ -1,0 +1,26 @@
+GIT WORKFLOW MINIMAL 3 COMMIT
+
+Jalankan dari folder utama setelah project berhasil dites.
+
+1. Inisialisasi repository
+   git init
+   git branch -M main
+
+2. Commit backend dan database
+   git add backend database .gitignore package.json package-lock.json scripts
+   git commit -m "feat(api): complete Eco-Share backend services"
+
+3. Commit frontend VueJS
+   git add frontend
+   git commit -m "feat(web): implement responsive Vue role-based application"
+
+4. Commit dokumentasi dan testing guide
+   git add README.md MULAI-DISINI.txt GIT-COMMIT-3-TAHAP.txt
+   git commit -m "docs: add setup testing and submission guide"
+
+5. Hubungkan ke GitHub/GitLab
+   git remote add origin URL_REPOSITORY_ANDA
+   git push -u origin main
+
+Catatan: file backend/.env dan frontend/.env sengaja tidak masuk commit.
+Yang masuk repository adalah .env.example.

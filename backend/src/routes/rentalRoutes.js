@@ -1,0 +1,16 @@
+const express = require('express')
+const controller = require('../controllers/rentalController')
+const asyncHandler = require('../utils/asyncHandler')
+const { verifyToken, onlyPemilik, onlyPenyewa } = require('../middleware/authMiddleware')
+
+const router = express.Router()
+router.use(verifyToken)
+router.post('/', onlyPenyewa, asyncHandler(controller.createRental))
+router.get('/my', onlyPenyewa, asyncHandler(controller.getMyRentals))
+router.get('/owner', onlyPemilik, asyncHandler(controller.getOwnerRentals))
+router.get('/:id/history', asyncHandler(controller.getHistory))
+router.patch('/:id/cancel', onlyPenyewa, asyncHandler(controller.cancel))
+router.patch('/:id/approve', onlyPemilik, asyncHandler(controller.approve))
+router.patch('/:id/reject', onlyPemilik, asyncHandler(controller.reject))
+router.patch('/:id/return', onlyPemilik, asyncHandler(controller.confirmReturn))
+module.exports = router

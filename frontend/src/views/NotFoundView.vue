@@ -1,0 +1,1 @@
+<template><div class="container py-5 text-center"><div class="display-1 text-secondary">404</div><h1 class="h2">Halaman tidak ditemukan</h1><RouterLink to="/" class="btn btn-success mt-2">Ke beranda</RouterLink></div></template>

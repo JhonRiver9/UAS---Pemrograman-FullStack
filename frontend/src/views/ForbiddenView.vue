@@ -1,0 +1,1 @@
+<template><div class="container py-5 text-center"><div class="display-1 text-danger"><i class="bi bi-shield-lock"></i></div><h1 class="h2 mt-3">Akses Ditolak</h1><p class="text-secondary">Akun Anda tidak memiliki hak akses untuk halaman ini.</p><RouterLink to="/" class="btn btn-success">Kembali</RouterLink></div></template>

@@ -1,0 +1,19 @@
+ECO-SHARE UAS — CARA CEPAT MENJALANKAN
+
+1. Pastikan Node.js, npm, dan MySQL/XAMPP sudah aktif.
+2. Buka CMD/PowerShell pada folder project ini.
+3. Jalankan: npm install
+4. Jalankan: npm run setup
+5. Bila MySQL memakai password, edit backend/.env.
+6. Jalankan: npm run db:setup
+7. Jalankan: npm run dev
+8. Buka http://localhost:5173
+
+AKUN DEMO
+Pemilik : pemilik@ecoshare.test / password123
+Penyewa : penyewa@ecoshare.test / password123
+
+TESTING
+npm test
+npm run lint
+npm run build
